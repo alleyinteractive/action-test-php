@@ -136,7 +136,7 @@ up the environment (install WordPress, rsync the repository, etc).
 
 - Specify the command to run for composer audit.
 - Accepts a string.
-- Defaults to `'composer audit --no-dev --locked --ansi --no-interaction --ignore-platform-reqs --no-progress'`.
+- Defaults to `'composer audit --no-dev --locked --ansi --no-interaction'`.
 
 ### `mantle-ci-branch`
 
